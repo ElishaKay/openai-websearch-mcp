@@ -245,3 +245,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Co-Authored-By**: Claude <noreply@anthropic.com>
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/conechoai-openai-websearch-mcp).
+
